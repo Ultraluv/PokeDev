@@ -15,4 +15,4 @@
 
 1. 克隆项目
 ```bash
-git clone 
+git clone https://github.com/Ultraluv/PokeDev.git
