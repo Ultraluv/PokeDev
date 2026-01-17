@@ -8,7 +8,6 @@ import androidx.activity.enableEdgeToEdge
 import com.ultraluv.pokedev.ui.screen.main.MainScreen
 import com.ultraluv.pokedev.ui.theme.PokeDevTheme
 import com.ultraluv.pokedev.util.language.ContextUtils.applyAppLocale
-import com.ultraluv.pokedev.util.language.LanguageManager
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint

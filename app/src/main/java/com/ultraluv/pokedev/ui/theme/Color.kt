@@ -14,7 +14,6 @@ import com.materialkolor.rememberDynamicColorScheme
 import com.materialkolor.PaletteStyle
 import com.ultraluv.pokedev.R
 import com.ultraluv.pokedev.ui.screen.settings.item.app_mode.ThemeConfig
-import com.ultraluv.pokedev.ui.screen.settings.item.app_mode.ThemeMode
 import com.ultraluv.pokedev.ui.screen.settings.item.app_mode.ThemeModes
 
 val PrimaryLight = Color(0xFF00697B)

@@ -7,7 +7,6 @@ import com.ultraluv.pokedev.network.model.APIResource
 import com.ultraluv.pokedev.network.model.NamedAPIResource
 import com.ultraluv.pokedev.network.paging.NamedPagingSource
 import com.ultraluv.pokedev.network.paging.UnNamedPagingSource
-import com.ultraluv.pokedev.room.entity.Generations
 import kotlinx.coroutines.flow.Flow
 import javax.inject.Inject
 
